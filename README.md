@@ -75,9 +75,11 @@ There is no prebuilt executable. To build a Windows one yourself, run `pip insta
 6. **Press your hotkey** or click "Start Typing" to begin typing the clipboard content
 7. Use the emergency stop key if you need to immediately stop typing
 
+When the app starts, the hotkey and the emergency stop key are blocked in other programs. They stop being blocked after you click "Save Settings" or record a new key.
+
 ## Security & Permissions
 
-The `keyboard` library requires administrative/root privileges to register global hotkeys. On some systems, you may need to run the application with elevated permissions.
+On Linux the `keyboard` library needs root to register global hotkeys (run with `sudo`). On Windows it works for normal windows; run the app as administrator if you want it to type into windows that are running as administrator.
 
 ## Customization
 
@@ -87,6 +89,10 @@ Clipboard Typer comes with three built-in themes:
 - Light: Default clean interface
 - Dark: Easier on the eyes in low-light environments
 - Hacker: Matrix-inspired green on black theme
+
+![Light theme](ExamplePictures/light_theme.png)
+![Dark theme](ExamplePictures/dark_theme.png)
+![Hacker theme](ExamplePictures/hacker_theme.png)
 
 ### Settings File
 
@@ -99,7 +105,7 @@ Your settings are saved in `clipboard_typer_settings.json` in the directory you 
 1. Ensure you've clicked "Save Settings" after changing hotkeys
 2. Try using different key combinations if a particular hotkey doesn't work
 3. Some applications may block global hotkeys
-4. Run the application with administrator privileges
+4. Run the application as root (Linux) or as administrator (Windows)
 
 ## License
 
