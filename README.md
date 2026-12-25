@@ -35,6 +35,8 @@ Clipboard Typer is a Python application that simulates human typing by reading t
   - `pyperclip`
   - `tkinter` (usually comes with Python)
 
+On Debian and Ubuntu, install tkinter with `sudo apt install python3-tk`. On Linux, `pyperclip` also needs `xclip`, `xsel` or `wl-clipboard` installed.
+
 ## Installation
 
 1. Clone the repository:
@@ -57,7 +59,7 @@ Clipboard Typer is a Python application that simulates human typing by reading t
    python clipboard-typer.py
    ```
 
-A prebuilt Windows executable is not kept in the repository. See the [Releases](https://github.com/DoingFedTime/PyTyper/releases) page, or build one yourself with `pip install pyinstaller` and `pyinstaller --onefile --noconsole clipboard-typer.py`.
+There is no prebuilt executable. To build a Windows one yourself, run `pip install pyinstaller` and then `pyinstaller --onefile --noconsole clipboard-typer.py`; the result is in the `dist` folder.
 
 ## Usage
 
@@ -88,7 +90,7 @@ Clipboard Typer comes with three built-in themes:
 
 ### Settings File
 
-Your settings are saved in `clipboard_typer_settings.json` in the directory you start the application from. You can manually edit this file if needed.
+Your settings are saved in `clipboard_typer_settings.json` in the directory you start the application from, when you click "Save Settings" and when you close the window. You can edit this file by hand, but it is ignored unless it contains `hotkey`, `stop_key`, `min_delay` and `max_delay`.
 
 ## Troubleshooting
 
